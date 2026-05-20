@@ -1,0 +1,10 @@
+﻿node_modules
+dist
+.wrangler
+.dev.vars
+*.tsbuildinfo
+assets/
+画像素材/
+スマホ用*.png
+server.js
+styles.css

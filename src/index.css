@@ -1,0 +1,121 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background: #dff4ff;
+    color: #111820;
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+}
+
+@layer components {
+  .section-title {
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 27px;
+    font-weight: 900;
+    line-height: 1.35;
+  }
+
+  .section-title::before,
+  .section-title::after {
+    content: "・・・・";
+    margin: 0 8px;
+    color: #168ce2;
+    font-size: 13px;
+    letter-spacing: 2px;
+    vertical-align: middle;
+  }
+
+  .card-arrow {
+    position: absolute;
+    right: 14px;
+    bottom: 18px;
+    display: grid;
+    height: 32px;
+    width: 32px;
+    place-items: center;
+    border: 2px solid #0877d6;
+    border-radius: 999px;
+    color: #0877d6;
+    font-size: 26px;
+    font-style: normal;
+    line-height: 1;
+  }
+
+  .price-card {
+    position: relative;
+    border: 1px solid #d4ebfb;
+    border-radius: 10px;
+    background: #fff;
+    padding: 20px 14px;
+    text-align: center;
+    box-shadow: 0 7px 18px rgba(8, 92, 150, .13);
+  }
+
+  .contact-btn {
+    position: relative;
+    display: flex;
+    min-height: 50px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 900;
+  }
+
+  .contact-btn > span:not(:first-child),
+  .contact-btn > span:first-child:not(.grid) {
+    display: grid;
+    height: 32px;
+    width: 32px;
+    place-items: center;
+    border: 2px dashed currentColor;
+    border-radius: 8px;
+    font-size: 8px;
+  }
+
+  .contact-btn i {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 28px;
+    font-style: normal;
+  }
+
+  @media (min-width: 768px) {
+    .section-title {
+      font-size: 36px;
+    }
+
+    .section-title::before,
+    .section-title::after {
+      content: "・・・・・・・・";
+      margin: 0 18px;
+      font-size: 18px;
+      letter-spacing: 3px;
+    }
+
+    .price-card {
+      border-radius: 16px;
+    }
+
+    .contact-btn {
+      min-height: 56px;
+      font-size: 24px;
+    }
+  }
+}

@@ -1,0 +1,7 @@
+﻿name = "clean-life-kanazawa"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-05-20"
+
+[vars]
+MICROCMS_SERVICE_DOMAIN = ""
+MICROCMS_BEFORE_AFTER_ENDPOINT = "before-after"
