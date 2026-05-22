@@ -17,7 +17,7 @@ function Button({ kind, children }: { kind: 'line' | 'blue' | 'white'; children:
 
 export function Hero() {
   return (
-    <section id="top" className="relative grid min-h-0 grid-cols-1 overflow-hidden bg-white pb-4 md:min-h-[765px] md:grid-cols-[64%_36%] md:bg-[linear-gradient(90deg,#fff_0_57%,rgba(255,255,255,.70)_71%,rgba(255,255,255,0)_100%)] md:pb-0">
+    <section id="top" className="relative grid min-h-[760px] grid-cols-1 overflow-hidden bg-white pb-4 md:min-h-[765px] md:grid-cols-[64%_36%] md:bg-[linear-gradient(90deg,#fff_0_57%,rgba(255,255,255,.70)_71%,rgba(255,255,255,0)_100%)] md:pb-0">
       <div className="relative z-[2] px-3.5 pt-8 md:py-[58px] md:pl-11 md:pr-0">
         <h1 className="font-mincho text-[34px] font-black leading-[1.55] text-[#092c55] md:text-[54px] md:leading-[1.62]">
           プロの<span className="text-[#088add]">清掃</span>で、<br />暮らしをもっと<span className="text-[#088add]">心地よく。</span>
@@ -37,7 +37,7 @@ export function Hero() {
           <Button kind="white">電話で相談</Button>
         </div>
       </div>
-      <Placeholder label="/images/hero-staff.png" className="relative ml-auto mt-[-16px] h-[292px] w-[58%] rounded-none border-0 object-contain object-bottom md:absolute md:right-0 md:top-0 md:mt-0 md:h-[645px] md:w-[430px]" />
+      <Placeholder label="/images/hero-staff.png" className="absolute right-[-46px] top-[108px] z-[1] h-[430px] w-[58%] rounded-none border-0 object-contain object-bottom max-[430px]:right-[-72px] max-[430px]:w-[72%] md:right-0 md:top-0 md:h-[645px] md:w-[430px]" />
       <div className="absolute bottom-5 right-4 z-[3] grid h-[130px] w-[130px] place-items-center rounded-full border-8 border-[#d7f2ff] bg-white p-3 text-center text-sm font-black leading-[1.55] text-clean-blue shadow-clean md:bottom-9 md:right-8 md:h-[206px] md:w-[206px] md:border-[12px] md:p-6 md:text-[23px]">
         金沢市・野々市市・<br />白山市対応
       </div>
